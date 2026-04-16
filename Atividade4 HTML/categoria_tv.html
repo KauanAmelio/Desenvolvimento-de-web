@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias de Tvs</title>
+    <link rel="stylesheet" href="produtos.css">
+</head>
+
+<body class="page-category-tvs">
+    
+    <header>
+        <p>Vendas de Tvs online</p>
+    </header>
+
+    <main>
+    <section class="banner"><p>Seja bem vindo</p></section>    
+    <h1>Categorias de produtos</h1>
+    <h2>Tvs</h2>
+    <ol id="primary-list"></ol>
+
+     <ul style="display: none;">
+        <li>
+            <img src="Samsung.jpg" alt="imagem de televisão samsung">
+            <h3>Modelo: Samsung</h3>
+            <h4>R$2.000</h4>
+            <h5>R$200,00 em 10x</h5>
+            <a href="https://www.pontofrio.com.br/smart-tv-samsung-crystal-uhd-4k-50-quot-polegadas-50du8000-com-painel-dynamic-crystal-color-design-airslim-e-alexa-bui/p/1567454836">Detalhes</a>
+        </li>
+    </ul>
+
+    <ul style="display: none;">
+        <li>
+            <img src="LG.jpg" alt="imagem de televisão LG"> 
+            <h3>Modelo: LG</h3>
+            <h4>R$5.000</h4>
+            <h5>R$500,00 em 10x</h5>
+            <a href="https://www.fujiokadistribuidor.com.br/smart-tv-lg-50um7500-led-50-uhd-4k-hdr-wifi-thinq-ai-4-hdmi-2-usb/p">Detalhes</a>   
+        </li>
+    </ul>
+    <table class="products-table">
+        <thead>
+            <tr>
+                <th>Imagem</th>
+                <th>Modelo</th>
+                <th>Preço</th>
+                <th>Parcelamento</th>
+                <th>Detalhes</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr class="Tv1">
+                <td><img src="Samsung.jpg" alt="imagem de televisão samsung"></td>
+                <td><h3>Modelo: Samsung</h3></td>
+                <td><h4>R$2.000</h4></td>
+                <td><h5>R$200,00 em 10x</h5></td>
+                <td><a href="https://www.pontofrio.com.br/smart-tv-samsung-crystal-uhd-4k-50-quot-polegadas-50du8000-com-painel-dynamic-crystal-color-design-airslim-e-alexa-bui/p/1567454836">Detalhes</a></td>
+            </tr>
+            <tr class="Tv2">
+                <td><img src="LG.jpg" alt="imagem de televisão LG"></td>
+                <td><h3>Modelo: LG</h3></td>
+                <td><h4>R$5.000</h4></td>
+                <td><h5>R$500,00 em 10x</h5></td>
+                <td><a href="https://www.fujiokadistribuidor.com.br/smart-tv-lg-50um7500-led-50-uhd-4k-hdr-wifi-thinq-ai-4-hdmi-2-usb/p">Detalhes</a></td>
+            </tr>
+        </tbody>
+
+    </main>
+
+    <footer>
+        <small>Todos os direitos reservados</small>
+    </footer>
+    
+</table>
+    
+    <form action="">
+        <h2>Formulario de solicitação de produto</h2>
+        <label for="name">Nome</label>
+        <input type="text" name="name">
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email">
+
+        <fieldset class="modelSelection">
+            <option value="lg">LG</option>
+            <option value="samsung">Samsung</option>
+        </fieldset>
+
+        <button type="reset">limpar</button>
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>
